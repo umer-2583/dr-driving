@@ -1,11 +1,8 @@
 Dr. Driving Lite
 
-A small Dr. Driving style game in 16-bit x86 assembly (NASM), made for our COAL project at FAST-NU. It runs as a DOS .com file in DOSBox.
+A small Dr. Driving style game in 16-bit x86 assembly (NASM), made for our COAL project at FAST-NU. 
 
-Build and run
-nasm proj__25L-3050_24L-2583__COAL_v2.asm -o coal.com
 
-Open DOSBox, mount the folder and run coal.com.
 
 Menu
 1 starts the Highway level
@@ -51,7 +48,7 @@ ESC	Back to menu
 Let go of the gas and the car slows down by itself.
 
 Files
-proj__25L-3050_24L-2583__COAL_v2.asm: the whole game in one file
+proj__25L-3050_24L-2583__COAL_.asm: the whole game in one file
 Team
 
 25L-3050 and 24L-2583, Section BDS-3A, Fall 2026
